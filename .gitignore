@@ -1,0 +1,31 @@
+# Build artifacts
+target/
+*.jar
+*.war
+
+# Log files
+*.log
+
+# Maven Wrapper (Keep this so the project is "runnable" anywhere)
+!.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse / Spring Tool Suite (STS)
+# We ignore these so the repo is IDE-agnostic
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
